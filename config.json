@@ -1,0 +1,1054 @@
+{
+  "_readme": "V2 (sportsbook only). Edit this file to change what is tracked. Region is fixed to the United Kingdom (geo GB). 'topics' are Google Trends topic entities (term = the topic ID); each has betting queries shown beneath it. 'brands' is the authoritative operator list. Each entry in 'groups' is ONE Google Trends request (max 5 terms on one 0-100 scale).",
+  "title": "UK Betting Demand Dashboard",
+  "subtitle": "Sportsbook · Google Trends · United Kingdom",
+  "credit": "Created by Jacob Whitmore",
+  "portfolio_label": "Our brands",
+  "live_data_url": "https://raw.githubusercontent.com/jacob-flutter/uk-betting-demand-data/main/latest.json",
+  "live_data_scripts": ["https://jacob-flutter.github.io/uk-betting-demand-data/latest.js", "https://cdn.jsdelivr.net/gh/jacob-flutter/uk-betting-demand-data@main/latest.js"],
+  "geo": "GB",
+  "hl": "en-GB",
+  "topics": [
+    {
+      "id": "football_betting",
+      "label": "Football Betting",
+      "term": "/g/11qh69rh9d",
+      "trends_name": "Soccer betting (Google Trends topic)",
+      "queries": [
+        "football betting",
+        "football odds",
+        "football tips",
+        "bet builder",
+        "acca",
+        "correct score"
+      ],
+      "related_queries": [
+        "football betting",
+        "bet builder",
+        "betting tips"
+      ],
+      "category": "football"
+    },
+    {
+      "id": "premier_league",
+      "label": "Premier League",
+      "term": "/m/02_tc",
+      "trends_name": "Premier League (Google Trends topic: football league)",
+      "queries": [
+        "premier league odds",
+        "premier league predictions",
+        "premier league betting",
+        "premier league tips"
+      ],
+      "related_queries": [
+        "premier league odds"
+      ],
+      "category": "football"
+    },
+    {
+      "id": "champions_league",
+      "label": "Champions League",
+      "term": "/m/0c1q0",
+      "trends_name": "UEFA Champions League (Google Trends topic)",
+      "queries": [
+        "champions league odds",
+        "champions league predictions",
+        "champions league betting"
+      ],
+      "related_queries": [
+        "champions league odds"
+      ],
+      "category": "football"
+    },
+    {
+      "id": "europa_league",
+      "label": "Europa League",
+      "term": "/m/01hrtp",
+      "trends_name": "UEFA Europa League (Google Trends topic)",
+      "queries": [
+        "europa league odds",
+        "europa league predictions"
+      ],
+      "related_queries": [
+        "europa league odds"
+      ],
+      "category": "football"
+    },
+    {
+      "id": "efl",
+      "label": "EFL",
+      "term": "/m/01hcn8",
+      "trends_name": "English Football League (Google Trends topic: Championship, League One, League Two)",
+      "queries": [
+        "championship odds",
+        "championship predictions",
+        "league one predictions"
+      ],
+      "related_queries": [
+        "championship odds"
+      ],
+      "category": "football"
+    },
+    {
+      "id": "horse_racing",
+      "label": "Horse Racing",
+      "term": "/m/0jxxt",
+      "trends_name": "Horse racing (Google Trends topic: Sports)",
+      "queries": [],
+      "related_queries": [],
+      "category": "racing"
+    },
+    {
+      "id": "gambling",
+      "label": "Gambling",
+      "term": "/m/034dj",
+      "search": "Gambling",
+      "titles": [
+        "Gambling"
+      ],
+      "category": "betting",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "Gambling (Google Trends topic: Topic)"
+    },
+    {
+      "id": "sports_betting",
+      "label": "Sports Betting",
+      "term": "/m/04t39d",
+      "search": "Sports betting",
+      "titles": [
+        "Sports betting"
+      ],
+      "category": "betting",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "Sports betting (Google Trends topic: Topic)"
+    },
+    {
+      "id": "odds",
+      "label": "Odds",
+      "term": "/m/017465",
+      "search": "Odds",
+      "titles": [
+        "Odds"
+      ],
+      "category": "betting",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "Odds (Google Trends topic: Topic)"
+    },
+    {
+      "id": "sportsbook",
+      "label": "Sportsbook",
+      "term": "/m/06jcdc",
+      "search": "Sportsbook",
+      "titles": [
+        "Sportsbook"
+      ],
+      "category": "betting",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "Sportsbook (Google Trends topic: Topic)"
+    },
+    {
+      "id": "horse_racing_betting",
+      "label": "Betting on Horse Racing",
+      "term": "/g/11hcszkj6v",
+      "search": "Horse racing betting",
+      "titles": [
+        "Betting on horse racing",
+        "Horse racing betting",
+        "Horse race betting"
+      ],
+      "category": "racing",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "Betting on horse racing (Google Trends topic: Topic)"
+    },
+    {
+      "id": "soccer",
+      "label": "Football (Soccer)",
+      "term": "/m/02vx4",
+      "search": "Football",
+      "titles": [
+        "Football",
+        "Association football",
+        "Soccer"
+      ],
+      "category": "football",
+      "queries": [],
+      "related_queries": [],
+      "type": "Sport",
+      "trends_name": "Football (soccer) (Google Trends topic: Sport, set by hand)"
+    },
+    {
+      "id": "world_cup",
+      "label": "FIFA World Cup",
+      "term": "/m/030q7",
+      "search": "FIFA World Cup",
+      "titles": [
+        "FIFA World Cup"
+      ],
+      "category": "football",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "FIFA World Cup (Google Trends topic: Football competition)"
+    },
+    {
+      "id": "conference_league",
+      "label": "Europa Conference League",
+      "term": "/g/11fhwkqkj7",
+      "search": "UEFA Conference League",
+      "titles": [
+        "UEFA Conference League",
+        "UEFA Europa Conference League"
+      ],
+      "category": "football",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "UEFA Conference League (Google Trends topic: Football competition)"
+    },
+    {
+      "id": "cheltenham",
+      "label": "Cheltenham Festival",
+      "term": "/m/054hmb",
+      "search": "Cheltenham Festival",
+      "titles": [
+        "Cheltenham Festival"
+      ],
+      "category": "racing",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "Cheltenham Festival (Google Trends topic: Topic)"
+    },
+    {
+      "id": "grand_national",
+      "label": "Grand National",
+      "term": "/m/0jx_4",
+      "search": "Grand National",
+      "titles": [
+        "Grand National",
+        "The Grand National"
+      ],
+      "category": "racing",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "The Grand National (Google Trends topic: Topic)"
+    },
+    {
+      "id": "greyhound_racing",
+      "label": "Greyhound Racing",
+      "term": "/m/09ptb",
+      "search": "Greyhound racing",
+      "titles": [
+        "Greyhound racing"
+      ],
+      "category": "racing",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "Greyhound racing (Google Trends topic: Topic)"
+    },
+    {
+      "id": "golf",
+      "label": "Golf",
+      "term": "/m/037hz",
+      "search": "Golf",
+      "titles": [
+        "Golf"
+      ],
+      "category": "other_sports",
+      "queries": [],
+      "related_queries": [],
+      "type": "Sport",
+      "trends_name": "Golf (Google Trends topic: Sport, set by hand)"
+    },
+    {
+      "id": "darts",
+      "label": "Darts",
+      "term": "/m/023hb6",
+      "search": "Darts",
+      "titles": [
+        "Darts"
+      ],
+      "category": "other_sports",
+      "queries": [],
+      "related_queries": [],
+      "type": "Sport",
+      "trends_name": "Darts (Google Trends topic: Sports)"
+    },
+    {
+      "id": "tennis",
+      "label": "Tennis",
+      "term": "/m/07bs0",
+      "search": "Tennis",
+      "titles": [
+        "Tennis"
+      ],
+      "category": "other_sports",
+      "queries": [],
+      "related_queries": [],
+      "type": "Sport",
+      "trends_name": "Tennis (Google Trends topic: Sport, set by hand)"
+    },
+    {
+      "id": "cricket",
+      "label": "Cricket",
+      "term": "/m/09xp_",
+      "search": "Cricket",
+      "titles": [
+        "Cricket"
+      ],
+      "category": "other_sports",
+      "queries": [],
+      "related_queries": [],
+      "type": "Sport",
+      "trends_name": "Cricket (Google Trends topic: Sports)"
+    },
+    {
+      "id": "boxing",
+      "label": "Boxing",
+      "term": "/m/01cgz",
+      "search": "Boxing",
+      "titles": [
+        "Boxing"
+      ],
+      "category": "other_sports",
+      "queries": [],
+      "related_queries": [],
+      "type": "Sport",
+      "trends_name": "Boxing (Google Trends topic: Sports)"
+    },
+    {
+      "id": "rugby_union",
+      "label": "Rugby Union",
+      "term": "/m/06br8",
+      "search": "Rugby union",
+      "titles": [
+        "Rugby union"
+      ],
+      "category": "other_sports",
+      "queries": [],
+      "related_queries": [],
+      "type": "Sport",
+      "trends_name": "Rugby union (Google Trends topic: Sports)"
+    },
+    {
+      "id": "snooker",
+      "label": "Snooker",
+      "term": "/m/06tn4",
+      "search": "Snooker",
+      "titles": [
+        "Snooker"
+      ],
+      "category": "other_sports",
+      "queries": [],
+      "related_queries": [],
+      "type": "Sport",
+      "trends_name": "Snooker (Google Trends topic: Sports)"
+    },
+    {
+      "id": "super_bowl",
+      "label": "Super Bowl",
+      "term": "/m/06x5s",
+      "search": "Super Bowl",
+      "titles": [
+        "Super Bowl"
+      ],
+      "category": "other_sports",
+      "queries": [],
+      "related_queries": [],
+      "trends_name": "Super Bowl (Google Trends topic: Championship)"
+    }
+  ],
+  "brands": [
+    {
+      "term": "bet365",
+      "label": "Bet365"
+    },
+    {
+      "term": "william hill",
+      "label": "William Hill"
+    },
+    {
+      "term": "paddy power",
+      "label": "Paddy Power"
+    },
+    {
+      "term": "ladbrokes",
+      "label": "Ladbrokes"
+    },
+    {
+      "term": "sky bet",
+      "label": "Sky Bet"
+    },
+    {
+      "term": "coral",
+      "label": "Coral"
+    },
+    {
+      "term": "betfred",
+      "label": "Betfred"
+    },
+    {
+      "term": "betfair",
+      "label": "Betfair"
+    },
+    {
+      "term": "betway",
+      "label": "Betway"
+    },
+    {
+      "term": "unibet",
+      "label": "Unibet"
+    },
+    {
+      "term": "midnite",
+      "label": "Midnite"
+    }
+  ],
+  "our_brands": [
+    "paddy power",
+    "betfair",
+    "sky bet"
+  ],
+  "anchor": "bet365",
+  "groups": {
+    "topic_football_betting": {
+      "family": "topic",
+      "topic": "football_betting",
+      "terms": [
+        "/g/11qh69rh9d"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_premier_league": {
+      "family": "topic",
+      "topic": "premier_league",
+      "terms": [
+        "/m/02_tc"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_champions_league": {
+      "family": "topic",
+      "topic": "champions_league",
+      "terms": [
+        "/m/0c1q0"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_europa_league": {
+      "family": "topic",
+      "topic": "europa_league",
+      "terms": [
+        "/m/01hrtp"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_efl": {
+      "family": "topic",
+      "topic": "efl",
+      "terms": [
+        "/m/01hcn8"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "br1": {
+      "family": "brand",
+      "terms": [
+        "bet365",
+        "william hill",
+        "paddy power",
+        "ladbrokes",
+        "sky bet"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "br2": {
+      "family": "brand",
+      "terms": [
+        "bet365",
+        "coral",
+        "betfred",
+        "betfair",
+        "betway"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "br3": {
+      "family": "brand",
+      "terms": [
+        "bet365",
+        "unibet",
+        "midnite"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_football_betting": {
+      "family": "query",
+      "topic": "football_betting",
+      "terms": [
+        "football betting"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_football_odds": {
+      "family": "query",
+      "topic": "football_betting",
+      "terms": [
+        "football odds"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_football_tips": {
+      "family": "query",
+      "topic": "football_betting",
+      "terms": [
+        "football tips"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_bet_builder": {
+      "family": "query",
+      "topic": "football_betting",
+      "terms": [
+        "bet builder"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_acca": {
+      "family": "query",
+      "topic": "football_betting",
+      "terms": [
+        "acca"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_correct_score": {
+      "family": "query",
+      "topic": "football_betting",
+      "terms": [
+        "correct score"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_premier_league_odds": {
+      "family": "query",
+      "topic": "premier_league",
+      "terms": [
+        "premier league odds"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_premier_league_predictions": {
+      "family": "query",
+      "topic": "premier_league",
+      "terms": [
+        "premier league predictions"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_premier_league_betting": {
+      "family": "query",
+      "topic": "premier_league",
+      "terms": [
+        "premier league betting"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_premier_league_tips": {
+      "family": "query",
+      "topic": "premier_league",
+      "terms": [
+        "premier league tips"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_champions_league_odds": {
+      "family": "query",
+      "topic": "champions_league",
+      "terms": [
+        "champions league odds"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_champions_league_predictions": {
+      "family": "query",
+      "topic": "champions_league",
+      "terms": [
+        "champions league predictions"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_champions_league_betting": {
+      "family": "query",
+      "topic": "champions_league",
+      "terms": [
+        "champions league betting"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_europa_league_odds": {
+      "family": "query",
+      "topic": "europa_league",
+      "terms": [
+        "europa league odds"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_europa_league_predictions": {
+      "family": "query",
+      "topic": "europa_league",
+      "terms": [
+        "europa league predictions"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_championship_odds": {
+      "family": "query",
+      "topic": "efl",
+      "terms": [
+        "championship odds"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_championship_predictions": {
+      "family": "query",
+      "topic": "efl",
+      "terms": [
+        "championship predictions"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "q_league_one_predictions": {
+      "family": "query",
+      "topic": "efl",
+      "terms": [
+        "league one predictions"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_horse_racing": {
+      "family": "topic",
+      "topic": "horse_racing",
+      "terms": [
+        "/m/0jxxt"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_gambling": {
+      "family": "topic",
+      "topic": "gambling",
+      "terms": [
+        "/m/034dj"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_sports_betting": {
+      "family": "topic",
+      "topic": "sports_betting",
+      "terms": [
+        "/m/04t39d"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_odds": {
+      "family": "topic",
+      "topic": "odds",
+      "terms": [
+        "/m/017465"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_sportsbook": {
+      "family": "topic",
+      "topic": "sportsbook",
+      "terms": [
+        "/m/06jcdc"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_horse_racing_betting": {
+      "family": "topic",
+      "topic": "horse_racing_betting",
+      "terms": [
+        "/g/11hcszkj6v"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_world_cup": {
+      "family": "topic",
+      "topic": "world_cup",
+      "terms": [
+        "/m/030q7"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_conference_league": {
+      "family": "topic",
+      "topic": "conference_league",
+      "terms": [
+        "/g/11fhwkqkj7"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_cheltenham": {
+      "family": "topic",
+      "topic": "cheltenham",
+      "terms": [
+        "/m/054hmb"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_grand_national": {
+      "family": "topic",
+      "topic": "grand_national",
+      "terms": [
+        "/m/0jx_4"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_greyhound_racing": {
+      "family": "topic",
+      "topic": "greyhound_racing",
+      "terms": [
+        "/m/09ptb"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_darts": {
+      "family": "topic",
+      "topic": "darts",
+      "terms": [
+        "/m/023hb6"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_cricket": {
+      "family": "topic",
+      "topic": "cricket",
+      "terms": [
+        "/m/09xp_"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_boxing": {
+      "family": "topic",
+      "topic": "boxing",
+      "terms": [
+        "/m/01cgz"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_rugby_union": {
+      "family": "topic",
+      "topic": "rugby_union",
+      "terms": [
+        "/m/06br8"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_snooker": {
+      "family": "topic",
+      "topic": "snooker",
+      "terms": [
+        "/m/06tn4"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_super_bowl": {
+      "family": "topic",
+      "topic": "super_bowl",
+      "terms": [
+        "/m/06x5s"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_soccer": {
+      "family": "topic",
+      "topic": "soccer",
+      "terms": [
+        "/m/02vx4"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_golf": {
+      "family": "topic",
+      "topic": "golf",
+      "terms": [
+        "/m/037hz"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    },
+    "topic_tennis": {
+      "family": "topic",
+      "topic": "tennis",
+      "terms": [
+        "/m/07bs0"
+      ],
+      "time": "today 5-y",
+      "ttl_hours": 144
+    }
+  },
+  "yoy_daily": {
+    "days": 120,
+    "years_back": 2,
+    "ttl_hours": 20
+  },
+  "related": {
+    "time": "today 1-m",
+    "ttl_hours": 44
+  },
+  "ambiguous_terms": [
+    "coral"
+  ],
+  "football_feed": {
+    "days_back": 120,
+    "days_ahead": 60,
+    "leagues": {
+      "eng.1": {
+        "name": "Premier League"
+      },
+      "uefa.champions": {
+        "name": "Champions League",
+        "midweek_only": true
+      },
+      "uefa.europa": {
+        "name": "Europa League",
+        "midweek_only": true
+      },
+      "eng.2": {
+        "name": "Championship"
+      },
+      "eng.3": {
+        "name": "League One"
+      },
+      "eng.4": {
+        "name": "League Two"
+      },
+      "eng.fa": {
+        "name": "FA Cup"
+      },
+      "eng.league_cup": {
+        "name": "Carabao Cup",
+        "midweek_only": true
+      },
+      "sco.1": {
+        "name": "Scottish Premiership"
+      }
+    },
+    "compare_years_back": 1,
+    "international": {
+      "uefa.nations": {
+        "name": "Nations League"
+      },
+      "fifa.worldq.uefa": {
+        "name": "World Cup qualifying"
+      },
+      "fifa.friendly": {
+        "name": "International friendlies"
+      }
+    },
+    "home_nations": [
+      "England",
+      "Scotland",
+      "Wales",
+      "Northern Ireland",
+      "Republic of Ireland"
+    ]
+  },
+  "fixture_popularity": {
+    "_readme": "Match popularity score = competition weight x (0.5 + club A + club B) x rivalry multiplier; European ties with no UK club are multiplied by no_uk_club_multiplier. A judgement-based proxy for how much UK interest a match draws, not a measured audience. Edit the weights and lists to taste.",
+    "competition_weight": {
+      "eng.1": 1.0,
+      "uefa.champions": 0.9,
+      "uefa.europa": 0.5,
+      "eng.fa": 0.5,
+      "eng.league_cup": 0.4,
+      "eng.2": 0.3,
+      "sco.1": 0.3,
+      "fifa.worldq.uefa": 0.8,
+      "uefa.nations": 0.7,
+      "fifa.friendly": 0.4,
+      "eng.3": 0.15,
+      "eng.4": 0.1
+    },
+    "club_tiers": {
+      "big club": {
+        "score": 1.0,
+        "teams": [
+          "Liverpool",
+          "Manchester United",
+          "Manchester City",
+          "Arsenal",
+          "Chelsea",
+          "Tottenham Hotspur"
+        ]
+      },
+      "well-supported club": {
+        "score": 0.5,
+        "teams": [
+          "Newcastle United",
+          "Aston Villa",
+          "Everton",
+          "West Ham United",
+          "Leeds United",
+          "Sunderland",
+          "Nottingham Forest",
+          "Celtic",
+          "Rangers"
+        ]
+      },
+      "European giant": {
+        "score": 0.5,
+        "teams": [
+          "Real Madrid",
+          "Barcelona",
+          "Bayern Munich",
+          "Paris Saint-Germain",
+          "Juventus",
+          "Internazionale",
+          "AC Milan",
+          "Atlético Madrid",
+          "Borussia Dortmund"
+        ]
+      }
+    },
+    "nations": {
+      "England": 1.0,
+      "Scotland": 0.6,
+      "Wales": 0.5,
+      "Republic of Ireland": 0.5,
+      "Northern Ireland": 0.4
+    },
+    "default_uk_club": 0.2,
+    "default_other": 0.05,
+    "rivalry_multiplier": 1.25,
+    "no_uk_club_multiplier": 0.3,
+    "rivalries": [
+      [
+        "Liverpool",
+        "Manchester United"
+      ],
+      [
+        "Liverpool",
+        "Everton"
+      ],
+      [
+        "Liverpool",
+        "Manchester City"
+      ],
+      [
+        "Manchester United",
+        "Manchester City"
+      ],
+      [
+        "Manchester United",
+        "Leeds United"
+      ],
+      [
+        "Manchester United",
+        "Arsenal"
+      ],
+      [
+        "Arsenal",
+        "Tottenham Hotspur"
+      ],
+      [
+        "Arsenal",
+        "Chelsea"
+      ],
+      [
+        "Chelsea",
+        "Tottenham Hotspur"
+      ],
+      [
+        "Newcastle United",
+        "Sunderland"
+      ],
+      [
+        "Aston Villa",
+        "Birmingham City"
+      ],
+      [
+        "Celtic",
+        "Rangers"
+      ],
+      [
+        "Heart of Midlothian",
+        "Hibernian"
+      ],
+      [
+        "Sheffield United",
+        "Leeds United"
+      ],
+      [
+        "Cardiff City",
+        "Swansea City"
+      ],
+      [
+        "England",
+        "Scotland"
+      ],
+      [
+        "England",
+        "Wales"
+      ]
+    ]
+  },
+  "compare": {
+    "ttl_hours": 20
+  },
+  "brand_intelligence": false,
+  "topic_categories": {
+    "betting": "General Betting",
+    "football": "Football",
+    "racing": "Racing",
+    "other_sports": "Other sports"
+  }
+}
