@@ -319,117 +319,117 @@
  },
  "fixtures:espn": {
   "error": null,
-  "ok_at": "2026-12-14T11:07:12Z",
+  "ok_at": "2026-12-14T14:40:28Z",
   "source": "espn scoreboard",
-  "tried_at": "2026-12-14T11:07:12Z"
+  "tried_at": "2026-12-14T14:40:28Z"
  },
  "q_acca": {
   "error": null,
-  "ok_at": "2026-12-08T11:52:04Z",
+  "ok_at": "2026-12-14T14:44:52Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:51:50Z"
+  "tried_at": "2026-12-14T14:44:45Z"
  },
  "q_bet_builder": {
   "error": null,
-  "ok_at": "2026-12-08T11:51:43Z",
+  "ok_at": "2026-12-14T14:44:33Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:51:29Z"
+  "tried_at": "2026-12-14T14:44:23Z"
  },
  "q_champions_league_betting": {
   "error": null,
-  "ok_at": "2026-12-08T11:54:52Z",
+  "ok_at": "2026-12-14T14:47:35Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:54:41Z"
+  "tried_at": "2026-12-14T14:47:23Z"
  },
  "q_champions_league_odds": {
   "error": null,
-  "ok_at": "2026-12-08T11:54:06Z",
+  "ok_at": "2026-12-14T14:46:52Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:53:58Z"
+  "tried_at": "2026-12-14T14:46:40Z"
  },
  "q_champions_league_predictions": {
   "error": null,
-  "ok_at": "2026-12-08T11:54:31Z",
+  "ok_at": "2026-12-14T14:47:15Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:54:18Z"
+  "tried_at": "2026-12-14T14:47:04Z"
  },
  "q_championship_odds": {
   "error": null,
-  "ok_at": "2026-12-08T11:55:58Z",
+  "ok_at": "2026-12-14T14:49:59Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:55:50Z"
+  "tried_at": "2026-12-14T14:49:46Z"
  },
  "q_championship_predictions": {
   "error": null,
-  "ok_at": "2026-12-08T11:56:20Z",
+  "ok_at": "2026-12-14T14:50:22Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:56:11Z"
+  "tried_at": "2026-12-14T14:50:09Z"
  },
  "q_correct_score": {
   "error": null,
-  "ok_at": "2026-12-08T11:52:28Z",
+  "ok_at": "2026-12-14T14:45:11Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:52:18Z"
+  "tried_at": "2026-12-14T14:45:01Z"
  },
  "q_europa_league_odds": {
   "error": null,
-  "ok_at": "2026-12-08T11:55:10Z",
+  "ok_at": "2026-12-14T14:49:10Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:55:01Z"
+  "tried_at": "2026-12-14T14:47:43Z"
  },
  "q_europa_league_predictions": {
   "error": null,
-  "ok_at": "2026-12-08T11:55:37Z",
+  "ok_at": "2026-12-14T14:49:32Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:55:24Z"
+  "tried_at": "2026-12-14T14:49:18Z"
  },
  "q_football_betting": {
   "error": null,
-  "ok_at": "2026-12-08T11:50:43Z",
+  "ok_at": "2026-12-14T14:43:37Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:49:27Z"
+  "tried_at": "2026-12-14T14:43:30Z"
  },
  "q_football_odds": {
   "error": null,
-  "ok_at": "2026-12-08T11:51:02Z",
+  "ok_at": "2026-12-14T14:43:56Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:50:52Z"
+  "tried_at": "2026-12-14T14:43:45Z"
  },
  "q_football_tips": {
   "error": null,
-  "ok_at": "2026-12-08T11:51:20Z",
+  "ok_at": "2026-12-14T14:44:16Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:51:11Z"
+  "tried_at": "2026-12-14T14:44:07Z"
  },
  "q_league_one_predictions": {
   "error": null,
-  "ok_at": "2026-12-08T11:56:41Z",
+  "ok_at": "2026-12-14T14:50:40Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:56:29Z"
+  "tried_at": "2026-12-14T14:50:29Z"
  },
  "q_premier_league_betting": {
   "error": null,
-  "ok_at": "2026-12-08T11:53:26Z",
+  "ok_at": "2026-12-14T14:46:11Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:53:18Z"
+  "tried_at": "2026-12-14T14:46:00Z"
  },
  "q_premier_league_odds": {
   "error": null,
-  "ok_at": "2026-12-08T11:52:45Z",
+  "ok_at": "2026-12-14T14:45:33Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:52:35Z"
+  "tried_at": "2026-12-14T14:45:24Z"
  },
  "q_premier_league_predictions": {
   "error": null,
-  "ok_at": "2026-12-08T11:53:06Z",
+  "ok_at": "2026-12-14T14:45:51Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:52:55Z"
+  "tried_at": "2026-12-14T14:45:43Z"
  },
  "q_premier_league_tips": {
   "error": null,
-  "ok_at": "2026-12-08T11:53:50Z",
+  "ok_at": "2026-12-14T14:46:33Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:53:38Z"
+  "tried_at": "2026-12-14T14:46:25Z"
  },
  "related:/g/11qh69rh9d": {
   "error": null,
@@ -577,9 +577,9 @@
  },
  "topic_champions_league": {
   "error": null,
-  "ok_at": "2026-12-08T11:47:27Z",
+  "ok_at": "2026-12-14T14:42:38Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:47:13Z"
+  "tried_at": "2026-12-14T14:42:24Z"
  },
  "topic_cheltenham": {
   "error": null,
@@ -607,21 +607,21 @@
  },
  "topic_efl": {
   "error": null,
-  "ok_at": "2026-12-08T11:49:13Z",
+  "ok_at": "2026-12-14T14:43:17Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:49:05Z"
+  "tried_at": "2026-12-14T14:43:10Z"
  },
  "topic_europa_league": {
   "error": null,
-  "ok_at": "2026-12-08T11:48:57Z",
+  "ok_at": "2026-12-14T14:42:59Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:47:39Z"
+  "tried_at": "2026-12-14T14:42:49Z"
  },
  "topic_football_betting": {
   "error": null,
-  "ok_at": "2026-12-08T11:46:46Z",
+  "ok_at": "2026-12-14T14:41:56Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:45:24Z"
+  "tried_at": "2026-12-14T14:40:28Z"
  },
  "topic_gambling": {
   "error": null,
@@ -667,9 +667,9 @@
  },
  "topic_premier_league": {
   "error": null,
-  "ok_at": "2026-12-08T11:47:06Z",
+  "ok_at": "2026-12-14T14:42:17Z",
   "source": "google",
-  "tried_at": "2026-12-08T11:46:54Z"
+  "tried_at": "2026-12-14T14:42:04Z"
  },
  "topic_rugby_union": {
   "error": null,
