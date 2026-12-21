@@ -319,9 +319,9 @@
  },
  "fixtures:espn": {
   "error": null,
-  "ok_at": "2026-12-21T03:10:05Z",
+  "ok_at": "2026-12-21T13:44:14Z",
   "source": "espn scoreboard",
-  "tried_at": "2026-12-21T03:10:05Z"
+  "tried_at": "2026-12-21T13:44:14Z"
  },
  "q_acca": {
   "error": null,
@@ -649,9 +649,9 @@
  },
  "topic_horse_racing": {
   "error": null,
-  "ok_at": "2026-12-15T11:00:03Z",
+  "ok_at": "2026-12-21T13:45:55Z",
   "source": "google",
-  "tried_at": "2026-12-15T10:58:40Z"
+  "tried_at": "2026-12-21T13:44:14Z"
  },
  "topic_horse_racing_betting": {
   "error": null,
