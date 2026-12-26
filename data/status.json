@@ -319,9 +319,9 @@
  },
  "fixtures:espn": {
   "error": null,
-  "ok_at": "2026-12-26T15:49:15Z",
+  "ok_at": "2026-12-26T18:04:51Z",
   "source": "espn scoreboard",
-  "tried_at": "2026-12-26T15:49:15Z"
+  "tried_at": "2026-12-26T18:04:51Z"
  },
  "q_acca": {
   "error": null,
@@ -354,10 +354,10 @@
   "tried_at": "2026-12-26T16:01:25Z"
  },
  "q_championship_odds": {
-  "error": "google: blocked (HTTP 429)",
-  "ok_at": "2026-12-20T15:23:57Z",
+  "error": null,
+  "ok_at": "2026-12-26T18:06:10Z",
   "source": "google",
-  "tried_at": "2026-12-26T16:05:53Z"
+  "tried_at": "2026-12-26T18:04:51Z"
  },
  "q_championship_predictions": {
   "error": null,
