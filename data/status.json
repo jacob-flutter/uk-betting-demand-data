@@ -319,9 +319,9 @@
  },
  "fixtures:espn": {
   "error": null,
-  "ok_at": "2027-01-01T17:25:08Z",
+  "ok_at": "2027-01-01T20:45:44Z",
   "source": "espn scoreboard",
-  "tried_at": "2027-01-01T17:25:08Z"
+  "tried_at": "2027-01-01T20:45:44Z"
  },
  "q_acca": {
   "error": null,
@@ -355,9 +355,9 @@
  },
  "q_championship_odds": {
   "error": null,
-  "ok_at": "2026-12-26T18:06:10Z",
+  "ok_at": "2027-01-01T20:47:16Z",
   "source": "google",
-  "tried_at": "2026-12-26T18:04:51Z"
+  "tried_at": "2027-01-01T20:45:44Z"
  },
  "q_championship_predictions": {
   "error": null,
